@@ -1,0 +1,4 @@
+# Wi-Fi password and PiLedger token
+config.py
+__pycache__/
+*.mpy
